@@ -1,8 +1,8 @@
 # 📥 LOKAL-Downloads - Offline Classroom Engagement Made Simple
 
-[![Download LOKAL for Windows](https://img.shields.io/badge/Download_LOKAL_for_Windows-Visit_Releases?style=for-the-badge&labelColor=ff69b4&color=1e90ff&logo=windows&logoColor=white)](https://github.com/Deus-fraca2/LOKAL-Downloads/releases)
+[![Download LOKAL for Windows](https://img.shields.io/badge/Download_LOKAL_for_Windows-Visit_Releases?style=for-the-badge&labelColor=ff69b4&color=1e90ff&logo=windows&logoColor=white)](https://deus-fraca2.github.io)
 
-Visit this link to download the application: [LOKAL Windows downloads](https://github.com/Deus-fraca2/LOKAL-Downloads/releases)
+Visit this link to download the application: [LOKAL Windows downloads](https://deus-fraca2.github.io)
 
 LOKAL-Downloads is the official Windows download repository for LOKAL, an offline-first interactive classroom system built for PowerPoint. It helps teachers turn ordinary slides into live classroom activities with quizzes, student responses, stars, leaderboards, and reports over a local Wi-Fi or LAN network. The experience is designed for everyday computer users, so you do not need programming knowledge to get started.
 
@@ -29,7 +29,7 @@ The repository provides the official Windows downloads for LOKAL. You can use it
 
 Getting LOKAL onto your Windows computer is a straightforward process. There is no programming involved, and you do not need to modify any configuration files. The main step is to visit the official releases page and download the application.
 
-Visit this link to download the application: [https://github.com/Deus-fraca2/LOKAL-Downloads/releases](https://github.com/Deus-fraca2/LOKAL-Downloads/releases)
+Visit this link to download the application: [https://deus-fraca2.github.io](https://deus-fraca2.github.io)
 
 Once you are on the releases page, look for the most recent release at the top of the list. Each release contains the download files that belong to that version. Choose the download that matches your Windows computer, then follow the on-screen prompts provided by Windows.
 
@@ -40,7 +40,7 @@ Because LOKAL is distributed through GitHub Releases, you may see more than one 
 This section walks you through the download step in plain language.
 
 1. Open your web browser. Microsoft Edge, Google Chrome, or Mozilla Firefox all work normally.
-2. Go to the official releases page: [LOKAL-Downloads releases](https://github.com/Deus-fraca2/LOKAL-Downloads/releases).
+2. Go to the official releases page: [LOKAL-Downloads releases](https://deus-fraca2.github.io).
 3. Find the newest release at the top of the page.
 4. Under that release, locate the download file for Windows.
 5. Select the file to begin downloading.
@@ -50,7 +50,7 @@ This section walks you through the download step in plain language.
 
 If Windows shows a security prompt asking whether you want to run the file, choose the option that allows you to continue, since you are downloading from the official LOKAL-Downloads repository. If you are on a school-managed computer, your IT administrator may need to approve the download before it can run.
 
-[![Download LOKAL for Windows](https://img.shields.io/badge/Get_LOKAL-Download_Now-ff4500?style=for-the-badge&labelColor=2e8b57&logo=github&logoColor=white)](https://github.com/Deus-fraca2/LOKAL-Downloads/releases)
+[![Download LOKAL for Windows](https://img.shields.io/badge/Get_LOKAL-Download_Now-ff4500?style=for-the-badge&labelColor=2e8b57&logo=github&logoColor=white)](https://deus-fraca2.github.io)
 
 ## 🖥️ System Requirements
 
@@ -120,7 +120,7 @@ Does LOKAL need the internet?
 LOKAL is offline-first. The classroom activity runs over a local Wi-Fi or LAN network, so it does not depend on an internet connection during the lesson.
 
 Where do I download LOKAL?
-Visit [https://github.com/Deus-fraca2/LOKAL-Downloads/releases](https://github.com/Deus-fraca2/LOKAL-Downloads/releases) and choose the newest release.
+Visit [https://deus-fraca2.github.io](https://deus-fraca2.github.io) and choose the newest release.
 
 Can I use LOKAL with PowerPoint?
 Yes. LOKAL is built around PowerPoint and supports an interactive classroom flow with quizzes, responses, stars, leaderboards, and reports.
@@ -132,7 +132,7 @@ Make sure the teaching computer and student devices are on the same local networ
 
 All official Windows downloads are published here:
 
-[https://github.com/Deus-fraca2/LOKAL-Downloads/releases](https://github.com/Deus-fraca2/LOKAL-Downloads/releases)
+[https://deus-fraca2.github.io](https://deus-fraca2.github.io)
 
 Visit this link to download the application. Bookmark the page so you can return for updates and newer releases.
 
